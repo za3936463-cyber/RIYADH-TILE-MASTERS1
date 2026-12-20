@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --navy-deep: #102235;
+  --navy-dark: #0B1926;
+  --gold-luxury: #C9A45C;
+  --gold-light: #DFC286;
+  --beige-warm: #E8DDCB;
+  --white-soft: #F7F5EF;
+  --grey-light: #ECEDEB;
+  --ink-primary: #0B1926;
+  --ink-muted: #747B83;
+}
+
+@theme inline {
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-dark: var(--navy-dark);
+  --color-gold-luxury: var(--gold-luxury);
+  --color-gold-light: var(--gold-light);
+  --color-beige-warm: var(--beige-warm);
+  --color-white-soft: var(--white-soft);
+  --color-grey-light: var(--grey-light);
+  --font-sans: var(--font-manrope), var(--font-ibm-arabic), var(--font-noto-arabic), system-ui, sans-serif;
+  --font-display: var(--font-cormorant), var(--font-ibm-arabic), var(--font-noto-arabic), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  interpolate-size: allow-keywords;
+}
+
+body {
+  background-color: var(--white-soft);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--navy-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-luxury);
+  border-radius: 9999px;
+}
+
+/* Native CSS Scroll Progress Indicator (with JS fallback in component) */
+@keyframes grow-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .scroll-progress-bar {
+      transform-origin: 0 50%;
+      animation: grow-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+    [dir="rtl"] .scroll-progress-bar {
+      transform-origin: 100% 50%;
+    }
+  }
+}
+
+/* Native Dialog & Top-Layer Scroll Containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(16, 27, 41, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+/* Form Validation: Only show errors after user interaction (:user-invalid) */
+.rtm-input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #c53030;
+  background-color: #fff5f5;
+}
+.rtm-input:is(:user-valid) {
+  border-color: #2f855a;
+}
+
+/* Accessibility: Visually hidden helper */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Luxury architectural subtle grid pattern */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(201, 164, 92, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 164, 92, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Custom Cursor hides default on fine pointer devices when enabled */
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button {
+    cursor: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

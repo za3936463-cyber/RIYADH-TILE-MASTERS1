@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "siteTitle": "RIYADH TILE MASTERS | Expert Tile Installation, Marble & Bathroom Renovation in Riyadh",
+    "siteDescription": "Professional tile installation, bathroom renovation, marble staircase work, and flooring solutions in Riyadh, Saudi Arabia. Request a free quote today.",
+    "homeTitle": "RIYADH TILE MASTERS | Expert Tile Installation & Bathroom Renovation in Riyadh",
+    "homeDescription": "Transform your space with expert tile craftsmanship. Professional tile installation, bathroom renovation, and marble solutions in Riyadh, Saudi Arabia.",
+    "aboutTitle": "About Us | RIYADH TILE MASTERS — Craftsmanship in Riyadh",
+    "aboutDescription": "Learn about Riyadh Tile Masters, our workmanship standards, quality-focused installation approach, and residential & commercial tiling solutions across Riyadh.",
+    "servicesTitle": "Our Services | RIYADH TILE MASTERS — Complete Tiling & Marble Solutions",
+    "servicesDescription": "Explore our complete range of tile installation, tile removal, bathroom renovation, floor & wall tiling, marble staircases, and outdoor paving in Riyadh.",
+    "tileTitle": "Professional Tile Installation in Riyadh | RIYADH TILE MASTERS",
+    "tileDescription": "Precision floor and wall tile installation, ceramic, porcelain, and large-format tile alignment for residential and commercial spaces in Riyadh.",
+    "bathroomTitle": "Bathroom Renovation & Tiling in Riyadh | RIYADH TILE MASTERS",
+    "bathroomDescription": "Transform your bathroom into a modern architectural space with precision wall & floor tiling, shower renovation, and marble finishing in Riyadh.",
+    "projectsTitle": "Our Projects | RIYADH TILE MASTERS — Design Showcase",
+    "projectsDescription": "Explore residential and commercial architectural tiling, bathroom renovation, and marble installation concepts for Riyadh properties.",
+    "galleryTitle": "Project Gallery | RIYADH TILE MASTERS — Original Site Photographs",
+    "galleryDescription": "View genuine on-site photographs of tile installation, leveling precision, and bathroom finishing by Riyadh Tile Masters.",
+    "contactTitle": "Contact Us & Get a Free Quote | RIYADH TILE MASTERS",
+    "contactDescription": "Contact Riyadh Tile Masters in Riyadh, Saudi Arabia. Call +966555923126, message on WhatsApp, or submit an enquiry for a free project quote."
+  },
+  "common": {
+    "brandName": "RIYADH TILE MASTERS",
+    "brandSubtitle": "Riyadh, Saudi Arabia",
+    "phone": "+966 55 592 3126",
+    "phoneRaw": "+966555923126",
+    "location": "Riyadh, Saudi Arabia",
+    "whatsappUs": "WhatsApp Us",
+    "callNow": "Call Now",
+    "getQuote": "Request a Free Quote",
+    "contactUs": "Contact Us",
+    "exploreServices": "Explore Our Services",
+    "learnMore": "Learn More",
+    "viewGallery": "View Real Work Gallery",
+    "scrollTop": "Scroll to top",
+    "languageLabel": "Language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "waDefaultMsg": "Hello Riyadh Tile Masters, I would like to inquire about your tile installation and renovation services in Riyadh."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "tileInstallation": "Tile Installation",
+    "bathroomRenovation": "Bathroom Renovation",
+    "projects": "Our Projects",
+    "gallery": "Gallery",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "heroEyebrow": "Riyadh Architectural Tiling & Marble",
+    "heroTitle": "Transform Your Space With Exceptional Tile Craftsmanship",
+    "heroDesc": "Professional tile installation, bathroom renovation, marble work and flooring solutions for residential and commercial spaces across Riyadh.",
+    "introEyebrow": "Who We Are",
+    "introTitle": "Precision Surfaces Built for Modern Riyadh Architecture",
+    "introDesc1": "Riyadh Tile Masters delivers dedicated tile installation, marble work, and bathroom renovation services for residential villas, apartments, and commercial properties across Riyadh.",
+    "introDesc2": "Every surface is prepared with strict attention to substrate leveling, adhesive selection, laser-guided alignment, and clean finishing—ensuring lasting beauty and structural reliability.",
+    "servicesEyebrow": "Our Core Expertise",
+    "servicesTitle": "Comprehensive Tiling & Marble Services",
+    "servicesSubtitle": "Tailored installation solutions for residential and commercial projects throughout Riyadh.",
+    "whyEyebrow": "Why Choose Us",
+    "whyTitle": "Standards Built Into Every Square Meter",
+    "whyItems": [
+      {
+        "title": "Professional Workmanship",
+        "desc": "Skilled installation executed with disciplined technique, clean cuts, and consistent joint spacing."
+      },
+      {
+        "title": "Attention to Detail",
+        "desc": "Laser-leveled alignment, lippage-free surfaces, and neat corner and trim finishing."
+      },
+      {
+        "title": "Quality-Focused Installation",
+        "desc": "Proper surface preparation and appropriate adhesive application for lasting durability."
+      },
+      {
+        "title": "Residential & Commercial Solutions",
+        "desc": "Equipped for private villas, apartments, offices, retail spaces, and contracting projects."
+      },
+      {
+        "title": "Professional Project Approach",
+        "desc": "Clear site assessment, organized execution, and respectful care of your property."
+      },
+      {
+        "title": "Customer-Focused Service",
+        "desc": "Direct communication in English, Arabic, and Urdu from initial consultation to final handover."
+      }
+    ],
+    "showcaseEyebrow": "Architectural Detail",
+    "showcaseTitle": "Craftsmanship Visible in Every Joint & Edge",
+    "showcaseDesc": "From expansive marble reception halls to precision-mitered bathroom niches, our focus remains on clean geometry and enduring finishes.",
+    "processEyebrow": "How We Work",
+    "processTitle": "Our 5-Step Installation Process",
+    "processSteps": [
+      {
+        "num": "01",
+        "title": "Consultation",
+        "desc": "Discuss your project scope, tile selection, and timeline via phone, WhatsApp, or enquiry."
+      },
+      {
+        "num": "02",
+        "title": "Project Assessment",
+        "desc": "On-site measurement and evaluation of floor, wall, or bathroom substrate conditions in Riyadh."
+      },
+      {
+        "num": "03",
+        "title": "Planning & Preparation",
+        "desc": "Surface cleaning, old tile removal if needed, leveling, and layout planning for optimal cuts."
+      },
+      {
+        "num": "04",
+        "title": "Professional Installation",
+        "desc": "Precision setting with leveling systems, clean alignment, and careful grouting."
+      },
+      {
+        "num": "05",
+        "title": "Final Inspection",
+        "desc": "Thorough walkthrough to verify surface flatness, joint consistency, and site cleanliness."
+      }
+    ],
+    "testimonialsEyebrow": "Client Feedback",
+    "testimonialsTitle": "What Our Clients Value",
+    "testimonialsNotice": "Demonstration Layout — Verified client reviews will be published here as provided by Riyadh Tile Masters.",
+    "testimonials": [
+      {
+        "initials": "AH",
+        "name": "Sample Client — Al Malqa",
+        "service": "Floor & Wall Tiling",
+        "rating": 5,
+        "quote": "Demonstration placeholder: Highlighting clean tile alignment, leveled floor surfaces, and organized site handover for residential villa projects."
+      },
+      {
+        "initials": "FK",
+        "name": "Sample Client — Al Olaya",
+        "service": "Bathroom Renovation",
+        "rating": 5,
+        "quote": "Demonstration placeholder: Showcasing precise shower niche cutting, neat floor slope toward drains, and refined bathroom tile finishing."
+      },
+      {
+        "initials": "MR",
+        "name": "Sample Contractor — Riyadh",
+        "service": "Marble Staircase Work",
+        "rating": 5,
+        "quote": "Demonstration placeholder: Reflecting dependable coordination, consistent joint lines, and clean marble step installation on commercial sites."
+      }
+    ],
+    "faqEyebrow": "Common Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Which areas of Riyadh do you serve?",
+        "a": "We serve residential and commercial clients across Riyadh, Saudi Arabia, including northern, central, eastern, and western districts."
+      },
+      {
+        "q": "Do you handle both new construction and renovation projects?",
+        "a": "Yes. We work on brand-new villa and commercial builds as well as renovations that require careful removal of old tiles before installing new surfaces."
+      },
+      {
+        "q": "What types of tiles and stone do you install?",
+        "a": "We install ceramic tiles, porcelain tiles, large-format slabs, bathroom wall and floor tiles, natural marble staircases, and outdoor sidewalk pavers."
+      },
+      {
+        "q": "How can I request an assessment or quote?",
+        "a": "You can call us directly at +966 55 592 3126, send project photos on WhatsApp, or submit your details through our Contact & Quote page."
+      },
+      {
+        "q": "Is roof or surface tiling available?",
+        "a": "Yes, roof and terrace surface tiling is available subject to on-site assessment and confirmation of project requirements."
+      }
+    ],
+    "ctaTitle": "Ready to Transform Your Space?",
+    "ctaDesc": "Ready to start your tile installation, marble work, or bathroom renovation in Riyadh? Reach out to our team for a clear assessment and quote."
+  },
+  "servicesList": {
+    "tileInstallation": {
+      "title": "Tile Installation",
+      "shortDesc": "Precision ceramic and porcelain tile installation with laser-guided alignment and durable bonding.",
+      "fullDesc": "Complete interior and exterior tile installation tailored for Riyadh homes and commercial buildings, using modern leveling clips and clean spacing.",
+      "benefits": [
+        "Lippage-free flat surfaces using leveling systems",
+        "Clean symmetrical layout planning",
+        "Accurate cutting around fixtures and corners"
+      ],
+      "applications": "Villas, apartments, majlis halls, kitchens, offices, and retail floors."
+    },
+    "tileRemoval": {
+      "title": "Tile Breaking & Removal",
+      "shortDesc": "Controlled removal of old, damaged, or outdated tiles with thorough subfloor preparation.",
+      "fullDesc": "Safe and organized breaking and removal of existing wall and floor tiles, clearing debris and preparing a sound, level base for fresh installation.",
+      "benefits": [
+        "Careful removal minimizing impact on surrounding areas",
+        "Subfloor cleaning and mortar bed preparation",
+        "Ready-to-tile level surface"
+      ],
+      "applications": "Renovated bathrooms, kitchens, living halls, and commercial refurbishments."
+    },
+    "bathroomRenovation": {
+      "title": "Bathroom Renovation",
+      "shortDesc": "Complete bathroom surface transformation with modern wall tiling, shower areas, and refined finishes.",
+      "fullDesc": "End-to-end bathroom tiling and surface renovation designed to turn dated bathrooms into clean, modern, and practical spaces.",
+      "benefits": [
+        "Precision floor slopes for proper water drainage",
+        "Clean recessed shower niches and edge trims",
+        "Coordinated wall and floor tile alignment"
+      ],
+      "applications": "Master bathrooms, guest washrooms, villa suites, and commercial restrooms."
+    },
+    "bathroomTiling": {
+      "title": "Bathroom Tile Installation",
+      "shortDesc": "Specialized wet-area wall and floor tiling with tight grout joints and moisture-ready finishing.",
+      "fullDesc": "Dedicated bathroom tile setting covering shower walls, vanity backsplashes, floor drains, and decorative accent bands.",
+      "benefits": [
+        "Accurate cuts around concealed mixers and wall-hung toilets",
+        "Uniform grout lines and neat silicone sealing",
+        "Slip-conscious floor tile placement"
+      ],
+      "applications": "Walk-in showers, wet rooms, powder rooms, and apartment bathrooms."
+    },
+    "floorWallTiling": {
+      "title": "Floor & Wall Tiling",
+      "shortDesc": "Seamless interior flooring and architectural feature wall tiling for residential and commercial spaces.",
+      "fullDesc": "High-precision floor and wall tiling across living rooms, corridors, kitchens, and commercial interiors with continuous visual flow.",
+      "benefits": [
+        "Aligned floor-to-wall grout grid",
+        "Clean mitered or profile-trimmed wall corners",
+        "Suitable for ceramic, porcelain, and large formats"
+      ],
+      "applications": "Reception halls, dining rooms, corridors, kitchens, and feature walls."
+    },
+    "marbleStaircase": {
+      "title": "Marble Staircase Installation",
+      "shortDesc": "Elegant natural marble treads, risers, and landings crafted with crisp edges and solid bedding.",
+      "fullDesc": "Skilled marble staircase installation combining structural stability, balanced step geometry, and polished architectural appeal.",
+      "benefits": [
+        "Consistent riser heights and tread alignment",
+        "Clean bullnose, chamfered, or mitered step edges",
+        "Solid mortar support eliminating hollow spots"
+      ],
+      "applications": "Villa main staircases, duplex interiors, entrance steps, and commercial lobbies."
+    },
+    "sidewalkPaving": {
+      "title": "Sidewalk & Pavement Tiling",
+      "shortDesc": "Durable outdoor walkway, courtyard, and perimeter paving built to withstand Riyadh's climate.",
+      "fullDesc": "Professional outdoor paving for villa courtyards, driveways, garden paths, and building sidewalks with proper drainage slopes.",
+      "benefits": [
+        "Weather-resistant outdoor installation",
+        "Even leveling and clean perimeter borders",
+        "Proper slope away from building foundations"
+      ],
+      "applications": "Villa courtyards, perimeter sidewalks, patio terraces, and entrance walkways."
+    },
+    "roofTiling": {
+      "title": "Roof / Surface Tiling Work",
+      "shortDesc": "Practical roof and terrace surface tiling for heat reflection and clean usable outdoor areas (subject to site confirmation).",
+      "fullDesc": "Dedicated roof and upper-terrace tiling solutions designed for durability, clean drainage slopes, and neat parapet finishing, confirmed after site inspection.",
+      "benefits": [
+        "Planned drainage gradients toward roof outlets",
+        "Clean expansion joints for thermal movement",
+        "Confirmed scope tailored to roof condition"
+      ],
+      "applications": "Villa flat roofs, rooftop majlis terraces, and utility roof decks."
+    }
+  },
+  "about": {
+    "heroEyebrow": "About Riyadh Tile Masters",
+    "heroTitle": "Dedicated Craftsmanship in Tile, Marble & Renovation",
+    "heroDesc": "Delivering disciplined tile installation, bathroom renovation, and marble work for homes and businesses across Riyadh, Saudi Arabia.",
+    "whoTitle": "Who We Are",
+    "whoDesc": "Riyadh Tile Masters (معلم بلاط الرياض) is a specialized tile, marble, and bathroom renovation team serving Riyadh. We focus on doing the fundamentals right: thorough surface preparation, accurate layout planning, reliable adhesive application, and crisp finishing.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "To deliver clean, durable, and visually refined tile and marble installations on every residential and commercial site—respecting our clients' timelines, materials, and spaces.",
+    "visionTitle": "Our Vision",
+    "visionDesc": "To be a trusted first choice in Riyadh for homeowners, property owners, and contractors seeking dependable tile craftsmanship and modern bathroom renovation.",
+    "approachTitle": "Our Work Approach",
+    "approachDesc": "We believe great tiling starts long before the first tile is laid. From evaluating substrate flatness to planning tile cuts so narrow slivers are avoided, our structured approach protects your material investment.",
+    "qualityTitle": "Quality & Craftsmanship",
+    "qualityPoints": [
+      "Proper subfloor cleaning and mortar bed leveling",
+      "Modern tile leveling clips to eliminate lippage",
+      "Consistent grout spacing and clean joint finishing",
+      "Accurate cutting around drains, niches, and fixtures"
+    ],
+    "resComTitle": "Residential & Commercial Work",
+    "resComDesc": "Whether renovating a single family bathroom in Riyadh or tiling expansive villa halls and commercial lobbies, we adapt our workflow to match project scale and site requirements.",
+    "ctaTitle": "Planning a Tiling or Renovation Project?",
+    "ctaDesc": "Speak directly with our team to discuss your requirements and schedule a site assessment in Riyadh."
+  },
+  "servicesPage": {
+    "heroEyebrow": "What We Do",
+    "heroTitle": "Complete Tile, Marble & Renovation Services",
+    "heroDesc": "From precision interior flooring and bathroom renovations to marble staircases and outdoor paving in Riyadh.",
+    "benefitsLabel": "Key Benefits",
+    "applicationsLabel": "Common Applications",
+    "detailCta": "Explore Service Details",
+    "quoteCta": "Request Quote for This Service"
+  },
+  "tilePage": {
+    "heroEyebrow": "Specialist Service",
+    "heroTitle": "Professional Tile Installation in Riyadh",
+    "heroDesc": "Precision floor and wall tiling in ceramic, porcelain, and large-format slabs for villas, apartments, and commercial interiors.",
+    "overviewTitle": "Tile Installation Overview",
+    "overviewDesc": "A great tile finish depends on substrate preparation, proper adhesive coverage, and disciplined alignment. We install tiles across Riyadh with modern leveling systems and careful layout planning.",
+    "floorTitle": "Floor Tile Installation",
+    "floorDesc": "Level, hollow-free floor tiling across living halls, bedrooms, kitchens, and corridors—ensuring smooth transitions between rooms and doorways.",
+    "wallTitle": "Wall Tile Installation",
+    "wallDesc": "Plumb, symmetrical wall tiling for bathrooms, kitchens, and architectural feature walls with clean edge trims and accurate fixture cutouts.",
+    "ceramicTitle": "Ceramic & Porcelain Tile Work",
+    "ceramicDesc": "Experienced handling of both classic glazed ceramic tiles and dense, low-absorption porcelain tiles using appropriate high-bond adhesives.",
+    "largeFormatTitle": "Large-Format Tiles & Precision Alignment",
+    "largeFormatDesc": "Large-format tiles demand extra care in subfloor flatness and leveling clips. We use precision wedges and spacers to maintain tight, even joints.",
+    "resComTitle": "Residential & Commercial Installation",
+    "resComItems": [
+      "Private Villas & Majlis Halls",
+      "Apartments & Kitchens",
+      "Offices, Showrooms & Retail Spaces",
+      "Contractor & Renovation Projects"
+    ],
+    "faqs": [
+      {
+        "q": "Do you use tile leveling systems?",
+        "a": "Yes. We use tile leveling clips and wedges, especially for rectified and large-format porcelain tiles, to keep edges flush and joints uniform."
+      },
+      {
+        "q": "Can you install new tiles over existing flooring?",
+        "a": "We assess the existing surface on-site first. When removal is best for durability and height clearance, we perform complete tile breaking and subfloor preparation."
+      },
+      {
+        "q": "Do you work with large-format porcelain slabs?",
+        "a": "Yes, subject to reviewing tile dimensions and site access during assessment."
+      }
+    ]
+  },
+  "bathroomPage": {
+    "heroEyebrow": "Luxury Wet-Area Craftsmanship",
+    "heroTitle": "Transform Your Bathroom Into a Modern Space",
+    "heroDesc": "Complete bathroom renovation and precision tile installation in Riyadh—combining clean aesthetics, proper drainage slopes, and durable finishes.",
+    "overviewTitle": "Bathroom Renovation Overview",
+    "overviewDesc": "Bathrooms require the highest level of tiling precision. From wall-hung toilet framing and concealed shower mixers to linear floor drains, every millimeter matters.",
+    "bathTileTitle": "Bathroom Tile Installation",
+    "bathTileDesc": "Coordinated floor and wall tiling with crisp grout lines, clean accent strips, and accurate cuts around sanitaryware and accessories.",
+    "showerTitle": "Shower Area Renovation",
+    "showerDesc": "Walk-in shower areas built with careful floor grading toward drains, recessed wall niches for storage, and neat edge finishing.",
+    "marbleTitle": "Marble & Tile Details",
+    "marbleDesc": "Refined marble thresholds, vanity ledges, and decorative tile transitions that elevate the bathroom's architectural character.",
+    "resComTitle": "Residential & Commercial Bathrooms",
+    "resComDesc": "We renovate master villa bathrooms, guest powder rooms, apartment washrooms, and commercial restroom facilities across Riyadh. Additional plumbing, electrical, or waterproofing scopes are handled only when confirmed with the client.",
+    "faqs": [
+      {
+        "q": "How do you ensure water drains properly in walk-in showers?",
+        "a": "We carefully screed and grade the shower floor toward the linear or square floor drain so water flows cleanly without pooling."
+      },
+      {
+        "q": "Can you build recessed tiled shower niches?",
+        "a": "Yes. We frame, line, and tile recessed wall niches with crisp mitered or trimmed edges for a clean modern look."
+      },
+      {
+        "q": "Do you also handle plumbing or waterproofing?",
+        "a": "Our core specialty is tile, marble, and bathroom surface renovation. Additional plumbing, electrical, or waterproofing work is coordinated only as confirmed with the client."
+      }
+    ]
+  },
+  "projectsPage": {
+    "heroEyebrow": "Architectural Concepts",
+    "heroTitle": "Our Projects & Design Showcase",
+    "heroDesc": "Explore residential and commercial tiling, bathroom renovation, and marble installation styles we execute across Riyadh.",
+    "demoNotice": "Demonstration Showcase: The concepts below illustrate architectural styles and service categories. View our genuine on-site client photographs in the Gallery.",
+    "goToGallery": "View Genuine Client Gallery",
+    "categories": {
+      "all": "All Categories",
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "bathroom": "Bathroom Renovation",
+      "marble": "Marble Work"
+    },
+    "items": [
+      {
+        "id": "demo-1",
+        "category": "residential",
+        "badge": "Demonstration Concept",
+        "title": "Modern Villa Reception Flooring",
+        "desc": "Expansive large-format porcelain and marble-look hall flooring with continuous grout alignment."
+      },
+      {
+        "id": "demo-2",
+        "category": "commercial",
+        "badge": "Demonstration Concept",
+        "title": "Commercial Lobby & Corridor Tiling",
+        "desc": "High-traffic commercial stone and porcelain flooring designed for clean symmetry and durability."
+      },
+      {
+        "id": "demo-3",
+        "category": "residential",
+        "badge": "Demonstration Concept",
+        "title": "Contemporary Salon Porcelain Layout",
+        "desc": "Warm neutral rectified porcelain tiles laid with minimal joints for an open architectural feel."
+      },
+      {
+        "id": "demo-4",
+        "category": "bathroom",
+        "badge": "Demonstration Concept",
+        "title": "Master Bathroom Suite Renovation",
+        "desc": "Floor-to-ceiling bathroom wall tiling, walk-in shower grading, and refined recessed niches."
+      },
+      {
+        "id": "demo-5",
+        "category": "marble",
+        "badge": "Demonstration Concept",
+        "title": "Natural Marble Staircase Finishing",
+        "desc": "Precision-cut marble treads and risers with crisp edges for residential villa staircases."
+      },
+      {
+        "id": "demo-6",
+        "category": "residential",
+        "badge": "Demonstration Concept",
+        "title": "Courtyard & Sidewalk Stone Paving",
+        "desc": "Outdoor anti-slip paving and perimeter walkways built with proper drainage slopes."
+      }
+    ]
+  },
+  "galleryPage": {
+    "heroEyebrow": "Authentic Portfolio",
+    "heroTitle": "Real On-Site Work Gallery",
+    "heroDesc": "Genuine photographs from our actual tile installation and bathroom finishing work in Riyadh. Click any photo to inspect in full screen.",
+    "filterAll": "All Photos",
+    "filterBathroom": "Bathroom Work",
+    "filterFloor": "Floor Tiling",
+    "photoCount": "Genuine Project Photographs",
+    "lightboxClose": "Close lightbox",
+    "lightboxPrev": "Previous photo",
+    "lightboxNext": "Next photo",
+    "photo1Title": "Recessed Shower Niches & Wall Tiling",
+    "photo1Caption": "Precision-cut dual shower wall niches framed and aligned with leveling clips during installation.",
+    "photo2Title": "Large-Format Floor Bed & Adhesive Setting",
+    "photo2Caption": "Prepared aggregate base with mortar bed, tile adhesive, and leveling spacers during floor installation.",
+    "photo3Title": "Expansive Hall Leveling System",
+    "photo3Caption": "Full-room large-format floor tiling secured with precision leveling clips for a flat, lippage-free finish.",
+    "photo4Title": "Completed Modern Bathroom Finishing",
+    "photo4Caption": "Finished bathroom featuring wall-hung sanitaryware, flush floor drain, dark accent trim, and clean shower tiling."
+  },
+  "contactPage": {
+    "heroEyebrow": "Get In Touch",
+    "heroTitle": "Contact Us & Request a Free Quote",
+    "heroDesc": "Reach out to Riyadh Tile Masters for residential or commercial tile installation, marble work, and bathroom renovation in Riyadh.",
+    "phoneCardTitle": "Call Directly",
+    "waCardTitle": "WhatsApp Chat",
+    "waCardDesc": "Send measurements or site photos directly",
+    "locCardTitle": "Service Area",
+    "locCardDesc": "All districts across Riyadh, Saudi Arabia",
+    "enquiryTitle": "General Enquiry",
+    "enquirySubtitle": "Have a question or want to schedule a site visit in Riyadh? Send us a message.",
+    "quoteTitle": "Detailed Free Quote Request",
+    "quoteSubtitle": "Share your project specifications for a tailored estimate.",
+    "fields": {
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address (Optional)",
+      "service": "Required Service",
+      "projectType": "Project Type",
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "location": "Project Location (District in Riyadh)",
+      "area": "Approximate Project Area (m² - Optional)",
+      "contactMethod": "Preferred Contact Method",
+      "methodPhone": "Phone Call",
+      "methodWhatsapp": "WhatsApp",
+      "methodEmail": "Email",
+      "details": "Project Details & Description",
+      "imageUpload": "Optional Project Photo (JPG/PNG, max 5MB)",
+      "submitEnquiry": "Send Enquiry",
+      "submitQuote": "Request Free Quote",
+      "submitting": "Submitting..."
+    },
+    "validation": {
+      "nameRequired": "Please enter your full name.",
+      "phoneRequired": "Please enter a valid phone number (e.g. +966 5X XXX XXXX).",
+      "emailInvalid": "Please enter a valid email address.",
+      "serviceRequired": "Please select a required service.",
+      "locationRequired": "Please enter your district or location in Riyadh.",
+      "detailsRequired": "Please provide brief details about your project."
+    },
+    "successEnquiry": "Thank you! Your enquiry has been received. Our team will contact you shortly, or you can message us directly on WhatsApp.",
+    "successQuote": "Thank you! Your quote request has been submitted successfully. We will review your project details and reach out soon.",
+    "whatsappFallbackNotice": "Your details are validated and ready. Click below to send your enquiry directly to our team on WhatsApp so it is received immediately:",
+    "whatsappFallbackButton": "Send Details via WhatsApp",
+    "errorGeneric": "Something went wrong while submitting your request. Please try again or contact us directly on WhatsApp at +966 55 592 3126.",
+    "mapTitle": "Riyadh Service Coverage Map"
+  },
+  "footer": {
+    "description": "Professional tile installation, bathroom renovation, marble staircase work, and flooring solutions in Riyadh, Saudi Arabia.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Main Services",
+    "contactInfo": "Contact & Location",
+    "socialTitle": "Connect",
+    "socialPlaceholder": "Social profiles configurable upon launch",
+    "rights": "All rights reserved."
+  }
+}
